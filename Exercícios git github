@@ -1,0 +1,55 @@
+Exercício 1 
+Explique, com suas palavras, a diferença entre Git e GitHub.
+O Git é um programa que serve para controlar as versões de um projeto, guardando todas as alterações que eu faço nos arquivos. Já o GitHub é um site onde eu posso armazenar esses projetos na internet, fazer backup e compartilhar o código com outras pessoas para trabalhar em conjunto.
+ 
+Exercício 2 
+Qual comando inicia um repositório Git na pasta atual?
+git init
+ 
+Exercício 3 
+Qual comando mostra quais arquivos foram modificados, adicionados ou ainda não rastreados?
+Git status
+ 
+Exercício 4 
+Considere os comandos abaixo:
+git add controle_fluxo.py
+git commit -m "Adiciona menu inicial" 
+Explique o que cada comando faz.
+git add controle_fluxo.py: adiciona o arquivo controle_fluxo.py à área de preparação (staging), indicando que suas alterações serão incluídas no próximo commit.
+git commit -m "Adiciona menu inicial": salva as alterações preparadas no histórico do Git com a mensagem "Adiciona menu inicial".
+ 
+Exercício 5 
+Por que não é recomendado deixar a conta GitHub conectada em computadores de laboratório?
+Porque outra pessoa pode acessar sua conta, alterar ou excluir repositórios, fazer commits em seu nome e ter acesso aos seus projetos
+ 
+Exercício 6 
+Crie uma mensagem de commit adequada para a seguinte alteração: você adicionou uma opção de tabuada ao programa 
+Python.
+Adiciona opção de tabuada ao programa
+ 
+Exercício 7 
+O que o arquivo .gitignore faz?
+O arquivo .gitignore informa ao Git quais arquivos ou pastas devem ser ignorados e não devem ser enviados para o repositório.
+ 
+Exercício 8 
+Qual comando envia os commits locais para o GitHub após o primeiro envio já ter sido configurado?
+Git push
+ 
+Exercício 9 
+Explique a diferença entre git restore arquivo.py e git restore –staged arquivo.py
+git restore arquivo.py: desfaz as alterações feitas no arquivo, restaurando a última versão salva.
+git restore --staged arquivo.py: remove o arquivo da área de preparação (staging), mas mantém as alterações feitas no arquivo.
+. 
+Exercício 10 
+Para que serve o arquivo README.md em um repositório GitHub?
+O README.md serve para apresentar informações sobre o projeto, como sua descrição, objetivo, instruções de uso, instalação e outras informações importantes
+ 
+Exercício 11 
+O que é um fork no GitHub?
+Um fork é uma cópia de um repositório para a sua conta no GitHub, permitindo fazer alterações sem modificar o projeto original.
+ 
+Exercício 12 
+Cite três informações que podem aparecer no README da atividade avaliativa.
+Nome do projeto.
+Descrição ou objetivo da atividade.
+Instruções de como executar o programa
